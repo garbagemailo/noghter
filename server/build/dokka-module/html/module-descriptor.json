@@ -1,0 +1,6 @@
+{
+  "name": "server",
+  "modulePath": "server",
+  "moduleOutputDirName": "module",
+  "moduleIncludesDirName": "includes"
+}
